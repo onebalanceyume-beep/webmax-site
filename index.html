@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<title>WEBMAX｜米子・山陰のホームページ制作・動画編集・ロゴ・予約システム</title>
-<meta name="description" content="鳥取県米子市のWEB MAX（代表 長尾儀弘）。米子・山陰で、いちばんリーズナブルを目指す。事業者さん向けに、ホームページ制作・動画編集・SEO対策・ロゴ作成・名刺チラシのデザイン・予約システム／ウェブアプリ制作を行います。LINEで気軽に相談できます。">
+<title>WEBMAX｜米子・山陰のホームページ制作・LP・サイト改善・動画編集・ロゴ・予約システム</title>
+<meta name="description" content="鳥取県米子市のWEB MAX（代表 長尾儀弘）。米子・山陰で、いちばんリーズナブルを目指す。事業者さん向けに、ホームページ制作・LP制作・既存サイトの改善・SEO対策・動画編集・ロゴ作成・名刺チラシのデザイン・予約システム／ウェブアプリ制作を行います。LINEで気軽に相談できます。">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#050506">
@@ -210,6 +210,8 @@
     display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
     background:var(--line);border:1px solid var(--line);
   }
+  .service-card.cta{display:none;text-decoration:none;color:inherit}
+  @media (min-width:901px){.service-card.cta{display:block}}
   @media (max-width:900px){.service-grid{grid-template-columns:repeat(2,1fr);}}
   @media (max-width:560px){.service-grid{grid-template-columns:1fr;}}
   .service-card{
@@ -346,7 +348,7 @@
         <p class="eyebrow">WEB PRODUCTION</p>
         <h1 class="display">WEBMAX</h1>
         <p class="hero-tagline">もっと便利に。<span>もっとカンタンに。</span></p>
-        <p class="catch">米子・山陰で、いちばんリーズナブルを目指す。事業者さんのホームページ・動画・ロゴ・予約システムを、まるごと一人で伴走します。</p>
+        <p class="catch">米子・山陰で、いちばんリーズナブルを目指す。事業者さんのホームページ・LP・動画・ロゴ・予約システム、既存サイトの改善だけのご依頼まで、まるごと一人で伴走します。</p>
         <div class="hero-actions">
           <a class="btn-primary" href="https://lin.ee/zk5zBuz" target="_blank" rel="noopener">
             LINEで相談する
@@ -354,7 +356,7 @@
           </a>
           <a class="btn-ghost" href="#service">できることを見る</a>
         </div>
-        <p class="hero-credit">WEB MAX 代表 長尾儀弘 — ホームページ制作 / 動画編集 / SEO対策 / ロゴ作成 / 名刺・チラシデザイン / 予約システム・ウェブアプリ制作</p>
+        <p class="hero-credit">WEB MAX 代表 長尾儀弘 — ホームページ制作 / LP制作 / 既存サイトの改善 / SEO対策 / 動画編集 / ロゴ作成 / 名刺・チラシデザイン / 予約システム・ウェブアプリ制作</p>
       </div>
       <div class="ticker" aria-hidden="true">
         <div class="ticker-track" id="tickerTrack"></div>
@@ -387,7 +389,7 @@
     <div class="wrap section">
       <div class="section-head">
         <p class="eyebrow">SERVICE</p>
-        <h2>できること、ぜんぶで6つ。</h2>
+        <h2>できること、ぜんぶで8つ。</h2>
       </div>
       <div class="service-grid" id="serviceGrid"></div>
     </div>
@@ -419,8 +421,8 @@
           <ul class="about-list">
             <li><span class="k">屋号</span><span class="v">WEB MAX</span></li>
             <li><span class="k">代表</span><span class="v">長尾 儀弘</span></li>
-            <li><span class="k">事業内容</span><span class="v">ホームページ制作・動画編集・SEO対策・ロゴ作成・名刺チラシのデザイン・予約システム／ウェブアプリ制作</span></li>
-            <li><span class="k">拠点</span><span class="v">鳥取県米子市</span></li>
+            <li><span class="k">事業内容</span><span class="v">ホームページ制作・LP制作・既存サイトの改善・SEO対策・動画編集・ロゴ作成・名刺チラシのデザイン・予約システム／ウェブアプリ制作</span></li>
+            <li><span class="k">所在地</span><span class="v">鳥取県米子市車尾6丁目8-59-B</span></li>
             <li><span class="k">対応エリア</span><span class="v">米子市・山陰エリア中心（対面での相談も可）／オンラインで全国対応</span></li>
             <li><span class="k">対応方法</span><span class="v">オンライン相談・LINEでのやり取りに対応</span></li>
           </ul>
@@ -458,7 +460,7 @@
 </main>
 
 <footer>
-  <span>&copy; 2026 WEB MAX — 長尾儀弘</span>
+  <span>&copy; 2026 WEB MAX — 長尾儀弘｜鳥取県米子市車尾6丁目8-59-B</span>
   <a href="#top">TOPへ戻る</a>
 </footer>
 
@@ -468,8 +470,10 @@
   // 例: 検索ワード → name: "ホームページ制作" の行を探して price: "" の中身を書き換える。
   var SERVICES = [
     { name: "ホームページ制作", desc: "米子・山陰の会社・店舗の顔となるHPを、目的に合わせて設計・制作します。", price: "" },
+    { name: "LP制作", desc: "広告やSNSから来たお客さんが、そのまま予約・問い合わせしたくなる1枚のページを制作します。", price: "" },
+    { name: "既存サイトの改善・修正", desc: "今あるホームページの手直し・更新・見た目の改善だけのご依頼もOKです。作り直しは不要です。", price: "" },
+    { name: "SEO対策", desc: "Googleなどの検索で、米子・山陰のお客さんに見つけてもらえるよう整えます。サイトを作り直さなくても、SEOの強化だけも承ります。", price: "" },
     { name: "動画編集", desc: "YouTube・Instagramのリール・サイト掲載用の動画を編集します。", price: "" },
-    { name: "SEO対策", desc: "Googleなどの検索で、米子・山陰のお客さんに見つけてもらえるよう整えます。", price: "" },
     { name: "ロゴ作成", desc: "ブランドの第一印象を決めるロゴを制作します。", price: "" },
     { name: "名刺・チラシのデザイン", desc: "名刺やチラシを、お店・会社の雰囲気に合わせてデザインします。", price: "" },
     { name: "予約システム・ウェブアプリ制作", desc: "Googleカレンダー連携など、店舗・サロン向けの予約の仕組みやウェブアプリを開発します。", price: "" }
@@ -485,6 +489,13 @@
       '<p>' + s.desc + '</p>';
     grid.appendChild(card);
   });
+  var cta = document.createElement('a');
+  cta.className = 'service-card cta';
+  cta.href = 'https://lin.ee/zk5zBuz';
+  cta.target = '_blank';
+  cta.rel = 'noopener';
+  cta.innerHTML = '<div class="num">&#10140;</div><h3>まずはLINEでご相談</h3><p>やりたいことが決まっていなくても大丈夫です。</p>';
+  grid.appendChild(cta);
 
   var priceList = document.getElementById('priceList');
   SERVICES.forEach(function(s){
